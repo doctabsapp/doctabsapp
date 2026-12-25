@@ -19,13 +19,15 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/doctabsapp/DocTabs-releases/main/assets/screenshot-dark.png">
-  <img src="https://raw.githubusercontent.com/doctabsapp/DocTabs-releases/main/assets/screenshot-light.png" alt="DocTabs showing every open Word, Excel and PowerPoint file as tabs in one bar">
+  <img src="https://raw.githubusercontent.com/doctabsapp/DocTabs-releases/main/assets/screenshot-light.png" alt="DocTabs 2 for Mac: open Word, Excel and PowerPoint files as a row of tabs right above the Office window">
 </picture>
 
-DocTabs lists every open Word, Excel and PowerPoint file as a tab in one bar. Click a tab and that file comes straight to the front. No hunting for windows, no lost focus. It works in 9 languages, needs no account and stays free.
+DocTabs puts every open Word, Excel and PowerPoint file in one row of tabs. Click a tab and that file comes straight to the front. No hunting for windows, no lost focus. It works in 9 languages, needs no account and stays free.
 
-- [Downloads and updates](https://github.com/doctabsapp/DocTabs-releases)
-- [Install guide](https://doctabs.app/guide/) · [What's new](https://doctabs.app/changelog/) · [Press Kit](https://doctabs.app/press/)
+**New: DocTabs 2 for Mac.** Your tabs sit right above the Office window and move with it. Find a file by typing a few letters, switch from the keyboard, and see when a newer version is in the same folder.
+
+- [Features, downloads and updates](https://github.com/doctabsapp/DocTabs-releases)
+- [Install guide](https://doctabs.app/guide/) · [What's new](https://github.com/doctabsapp/DocTabs-releases/releases/latest) · [Press Kit](https://doctabs.app/press/)
 - Questions or ideas: [support@doctabs.app](mailto:support@doctabs.app)
 
 DocTabs is made by Daymonthyear LLC in Ulaanbaatar, Mongolia.
