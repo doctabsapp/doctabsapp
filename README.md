@@ -87,8 +87,8 @@ DocTabs puts every open document in one row of tabs. Click a tab and that file c
 
 <table>
   <tr>
-    <td width="31%"><b>Need help installing?</b></td>
-    <td width="69%">The <a href="https://doctabs.app/guide/">install guide</a> has pictures for every step.</td>
+    <td width="290"><b>Need help installing?</b></td>
+    <td width="560">The <a href="https://doctabs.app/guide/">install guide</a> has pictures for every step.</td>
   </tr>
   <tr>
     <td><b>What’s new?</b></td>
