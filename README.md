@@ -23,7 +23,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/doctabsapp/DocTabs-releases/main/assets/hero-dark.webp">
-  <img src="https://raw.githubusercontent.com/doctabsapp/DocTabs-releases/main/assets/hero-light.webp" alt="DocTabs 2 for Mac: open Word, Excel and PowerPoint files as a row of tabs right above the Office window">
+  <img src="https://raw.githubusercontent.com/doctabsapp/DocTabs-releases/main/assets/hero-light.webp" alt="DocTabs 2: open Word, Excel and PowerPoint files as a row of tabs right above the Office window">
 </picture>
 
 <br>
@@ -33,7 +33,7 @@ DocTabs puts every open document in one row of tabs. Click a tab and that file c
 
 <br>
 
-## New in DocTabs 2 for Mac
+## New in DocTabs 2
 
 <table>
   <tr>
@@ -51,7 +51,7 @@ DocTabs puts every open document in one row of tabs. Click a tab and that file c
         <img src="https://raw.githubusercontent.com/doctabsapp/DocTabs-releases/main/assets/feature-search-light.webp" alt="Search results for budget: open files, a recently closed file and a workspace">
       </picture>
       <h3>Type a name. You’re there.</h3>
-      <p>Press <kbd>⌃</kbd> <kbd>K</kbd> and find any open or recently closed file.</p>
+      <p>Find any open or recently closed file by its name or folder.</p>
     </td>
   </tr>
 </table>
