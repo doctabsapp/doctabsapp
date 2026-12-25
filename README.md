@@ -22,8 +22,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/doctabsapp/DocTabs-releases/main/assets/screenshot-dark.png">
-  <img src="https://raw.githubusercontent.com/doctabsapp/DocTabs-releases/main/assets/screenshot-light.png" alt="DocTabs 2 for Mac: open Word, Excel and PowerPoint files as a row of tabs right above the Office window">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/doctabsapp/DocTabs-releases/main/assets/hero-dark.webp">
+  <img src="https://raw.githubusercontent.com/doctabsapp/DocTabs-releases/main/assets/hero-light.webp" alt="DocTabs 2 for Mac: open Word, Excel and PowerPoint files as a row of tabs right above the Office window">
 </picture>
 
 <br>
